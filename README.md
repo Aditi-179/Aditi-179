@@ -4,16 +4,13 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Press+Start+2P&size=12&duration=3000&pause=1000&color=89965A&center=true&vCenter=true&width=650&lines=UI%2FUX+Designer;Frontend+Engineer;Exploring+Agentic+AI;Building+Creative+Tech"/>
+  <img src="https://readme-typing-svg.herokuapp.com?font=Press+Start+2P&size=29&duration=3000&pause=1000&color=89965A&center=true&vCenter=true&width=900&lines=UI%2FUX+Designer;Frontend+Engineer;Exploring+Agentic+AI;Building+Creative+Tech"/>
 </p>
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=Aditi-179&label=PROFILE+VIEWS&color=535D38&style=flat-square"/>
 </p>
 
----
-
-<img align="right" src="mygif.gif" width="300"/>
 
 
 ---
